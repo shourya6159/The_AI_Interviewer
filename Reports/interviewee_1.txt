@@ -1,0 +1,34 @@
+INTERVIEWEE 1 DATA:
+DRESS: TSHIRT  GRADE: 4/10
+A1: Likes: 0  umm: 0  GRADE: 10/10
+A2: Likes: 0  umm: 0  GRADE: 10/10
+A3: Likes: 0  umm: 0  GRADE: 10/10
+
+TOTAL GRADE: 34/40
+PERSONALITY GRADE (A1-A3): 30/30
+DRESS GRADE: 4/10
+
+DRESS VOTE DETAILS:
+{
+  "vote_counts": {
+    "shirt": 8,
+    "tshirt": 11
+  },
+  "score_sums": {
+    "shirt": 4.422896981239319,
+    "tshirt": 8.344575583934784
+  },
+  "frames": 19,
+  "seconds": 10.0
+}
+
+FIND ENTIRE CONVERSATION BELOW:
+INTERVIEWER: Hello, welcome to the interview. Please introduce yourself.
+INTERVIEWEE INTRODUCTION: Hello, I'm Shaurya Sharma, I am a final year electronics and engineering student. I made a line following row robot for medical response. [ASR raw: Hello, I'm Shaura Sharma, I am a final year electronics and engineering student. I made a line following row robot for medical response.]
+INTERVIEWER Q1: It is good to have you here, Shaurya. How did you define the requirements for your line following robot before building it?
+INTERVIEWEE A1: I decide to use a camera to follow the line and the LIDAR to avoid obstacles. [ASR raw: I decided to use a camera to follow the line and the LIDAR to avoid obstacles.]
+INTERVIEWER Q2: How did you test the safety architecture?
+INTERVIEWEE A2: I tested it in simulation and then deployed it real hardware.
+INTERVIEWER FINAL PROMPT: Thank you. Is there anything else you would like to add?
+INTERVIEWEE A3 (not fed to LLM): Thank you. I'm done.
+INTERVIEWER: Thank you, you may leave now.

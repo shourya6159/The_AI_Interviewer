@@ -1,0 +1,13 @@
+# Laptop prototype (Integrator/integrator.py and the component tests). Python 3.10+.
+torch>=2.0
+torchvision>=0.15
+numpy<2
+opencv-python>=4.8
+librosa>=0.10
+matplotlib>=3.5
+pillow>=9
+sounddevice>=0.4.6
+soundfile>=0.12
+requests>=2.25
+websockets>=14.0
+rapidfuzz>=3.9

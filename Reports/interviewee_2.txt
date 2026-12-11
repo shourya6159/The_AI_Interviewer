@@ -1,0 +1,32 @@
+INTERVIEWEE 2 DATA:
+DRESS: TSHIRT  GRADE: 4/10
+A1: Likes: 0  umm: 0  GRADE: 10/10
+A2: Likes: 0  umm: 0  GRADE: 10/10
+A3: Likes: 0  umm: 0  GRADE: 10/10
+
+TOTAL GRADE: 34/40
+PERSONALITY GRADE (A1-A3): 30/30
+DRESS GRADE: 4/10
+
+DRESS VOTE DETAILS:
+{
+  "vote_counts": {
+    "tshirt": 19
+  },
+  "score_sums": {
+    "tshirt": 12.914350688457489
+  },
+  "frames": 19,
+  "seconds": 10.0
+}
+
+FIND ENTIRE CONVERSATION BELOW:
+INTERVIEWER: Hello, welcome to the interview. Please introduce yourself.
+INTERVIEWEE INTRODUCTION: Hello. I am Sharisharma, I'm a final year
+INTERVIEWER Q1: Can you walk me through how your project works, I?
+INTERVIEWEE A1: My project doesn't work.
+INTERVIEWER Q2: How did you measure the project from the project?
+INTERVIEWEE A2: Project. Project. Project.
+INTERVIEWER FINAL PROMPT: Thank you. Is there anything else you would like to add?
+INTERVIEWEE A3 (not fed to LLM): Not trying to add anything else.
+INTERVIEWER: Thank you, you may leave now.

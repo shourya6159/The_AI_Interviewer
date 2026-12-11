@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+ESP/include/secrets.h
+ESP/.pio/
+ESP/tools/host_test/build/
+Preprocessor/TTS/cache/

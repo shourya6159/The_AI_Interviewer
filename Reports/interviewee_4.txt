@@ -1,0 +1,36 @@
+INTERVIEWEE 4 DATA:
+DRESS: TSHIRT GRADE: 4/10
+A1: Likes: 0 umm: 0 GRADE: 10/10
+A2: Likes: 0 umm: 0 GRADE: 10/10
+A3: Likes: 0 umm: 0 GRADE: 10/10
+
+TOTAL GRADE: 34/40
+PERSONALITY GRADE (A1-A3): 30/30
+DRESS GRADE: 4/10
+
+DRESS VOTE DETAILS:
+{
+  "vote_counts": {
+    "suit": 1,
+    "shirt": 6,
+    "tshirt": 12
+  },
+  "score_sums": {
+    "suit": 0.3631141781806946,
+    "shirt": 2.93109068274498,
+    "tshirt": 6.488397419452667
+  },
+  "frames": 19,
+  "seconds": 10.0
+}
+
+FIND ENTIRE CONVERSATION BELOW:
+INTERVIEWER: Hello, welcome to the interview. Please introduce yourself.
+INTERVIEWEE INTRODUCTION: Hello. Myself, Sauria. I am BTech. Third year, IIT Guwahati. Third year? I made a line following robot which works autonomous. [ASR raw: Hello. Myself, Sauria. I am BTech. Third year, IIT Guwahati. Third year? I made a line following robot which works autonomously.]
+INTERVIEWER Q1: Thank you for taking the time to speak, following. What would you change in the next revision of your line following robot?
+INTERVIEWEE A1: So that we can make it more robust for the hard conditions for making harder turns.
+INTERVIEWER Q2: What method did you use to beam the robot?
+INTERVIEWEE A2: We can't beam the robot. What do you mean by beam?
+INTERVIEWER FINAL PROMPT: Thank you. Is there anything else you would like to add?
+INTERVIEWEE A3 (not fed to LLM): Give me the job I really need the job around 50 LPA. You have to give the job. You can't do anything. You have to give.
+INTERVIEWER: Thank you, you may leave now.

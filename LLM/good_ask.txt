@@ -1,0 +1,8 @@
+python3 train_interviewer.py generate --intro "Hi, my name is Vishnu Sharma. I am a final year electronics and communication engineering student. I recently built a line following robot to take patients to hospitals." --q1 "Thank you for walking me through your background, Vishnu. How did you define the requirements for your line following robot before building it?" --a1 "I decided to use a camera to follow the line and a LIDAR to avoid obstacles."
+
+How did you test the safety architecture?
+
+
+python3 train_interviewer.py generate --intro "Hi, my name is Shourya Sharma. I am a second year electronics and communication engineering student. I recently built a line following robot to take patients to hospitals." --q1 "Thank you for walking me through your background, Shourya. How did you define the requirements for your line following robot before building it?" --a1 "I decided to use a camera to follow the line and a LIDAR to avoid obstacles."
+
+How did you test the safety architecture?
